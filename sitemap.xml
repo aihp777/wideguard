@@ -13,6 +13,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.wideguard.co.kr/safelog</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.wideguard.co.kr/privacy.html</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>

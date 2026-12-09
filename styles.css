@@ -232,6 +232,13 @@ button { font: inherit; color: inherit; }
 }
 .nav a:hover { color: #fff; }
 .nav a:hover::after { width: 100%; }
+.nav a.nav__safelog {
+  color: var(--gold-l);
+  font-weight: 600;
+}
+.nav a.nav__safelog::after { background: var(--gold-l); }
+.nav a.nav__safelog:hover { color: #fff; }
+
 .nav__cta { display: none; }
 .nav__tel { display: none; font-weight: 700 !important; letter-spacing: 0.02em !important; }
 
@@ -1840,4 +1847,13 @@ button { font: inherit; color: inherit; }
 }
 @media (max-width: 720px) {
   .faq__item summary { padding-right: 34px; }
+}
+
+/* 짧은 화면(가로 900px 이하 · 세로 700px 이하)에서 모바일 메뉴 항목이
+   화면 밖으로 밀리지 않도록 간격을 줄인다. (안심로그 메뉴 추가분 대응) */
+@media (max-width: 900px) and (max-height: 700px) {
+  .nav { padding-top: 74px; padding-bottom: 24px; }
+  .nav a { padding: 13px 0; }
+  .nav__cta { margin-top: 12px; padding: 12px 16px !important; }
+  .nav__tel { margin-top: 14px; }
 }
