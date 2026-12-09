@@ -2,7 +2,8 @@
   "cleanUrls": false,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/consult", "destination": "/consult.html" }
+    { "source": "/consult", "destination": "/consult.html" },
+    { "source": "/safelog", "destination": "/safelog.html" }
   ],
   "functions": {
     "api/inquiry.js": { "maxDuration": 10 }
